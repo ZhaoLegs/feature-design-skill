@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feature Design · 界面设计稿</title>
+  <script>document.documentElement.dataset.view = new URLSearchParams(location.search).get('view') || '';</script>
+  <link rel="stylesheet" href="designs.css">
+</head>
+<body>
+  <nav class="contents" aria-label="示例目录">
+    <a href="#recap">沿用现有设计</a>
+    <a href="#booking">同一内容的两种风格</a>
+  </nav>
+
+  <main>
+    <section class="board recap-board" id="recap" aria-labelledby="recap-heading">
+      <header class="board-header">
+        <h1 id="recap-heading">给录音产品加每日回顾</h1>
+        <p>沿用详情页的字级、边距与内容分组</p>
+      </header>
+      <div class="comparison">
+        <section aria-labelledby="recording-label">
+          <h2 class="label" id="recording-label">现有录音详情</h2>
+          <div class="screen recorder">
+            <div class="status"><span>9:41</span><span class="connection" aria-hidden="true">▴ ◒ ▰</span></div>
+            <header class="app-header"><span class="back" aria-hidden="true">‹</span>声笺<span></span></header>
+            <div class="voice-padding">
+              <p class="meta">6月14日 · 16:28</p>
+              <h3 class="voice-title">展签校对</h3>
+              <div class="audio-panel">
+                <span class="play-icon" aria-hidden="true">▶</span>
+                <div class="audio-track">
+                  <svg class="wave" viewBox="0 0 196 36" aria-hidden="true"><path d="M3 15V21 M10 13V23 M17 9V27 M24 12V24 M31 6V30 M38 2V34 M45 11V25 M52 5V31 M59 10V26 M66 2V34 M73 6V30 M80 12V24 M87 8V28 M94 2V34 M101 6V30 M108 11V25 M115 8V28 M122 3V33 M129 13V23 M136 8V28 M143 6V30 M150 11V25 M157 3V33 M164 9V27 M171 5V31 M178 12V24 M185 14V22 M192 16V20"/></svg>
+                  <div class="time"><span>00:00</span><span>04:12</span></div>
+                </div>
+              </div>
+              <h4 class="voice-section">转录</h4>
+              <div class="transcript">
+                <div class="cue" id="transcript-source"><span class="timestamp">00:36</span><p>展签第一行先放作品名，后面一两句说清楚。每块展签控制在四十字以内。</p></div>
+                <div class="cue"><span class="timestamp">02:18</span><p>蓝色那张照片先留着，下次拿到墙边一起看。</p></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="review-label">
+          <h2 class="label" id="review-label">新增每日回顾</h2>
+          <div class="screen recorder">
+            <div class="status"><span>9:41</span><span class="connection" aria-hidden="true">▴ ◒ ▰</span></div>
+            <header class="app-header"><span class="back" aria-hidden="true">‹</span>每日回顾<span></span></header>
+            <div class="voice-padding">
+              <p class="meta">6月14日</p>
+              <h3 class="voice-title">一张展签，一壶茶</h3>
+              <div class="voice-stats"><div><strong>3</strong><span>段录音</span></div><div><strong>24 分钟</strong><span>记录时长</span></div></div>
+              <div class="article">
+                <p>展签的第一行留给作品名，剩下的文字收在四十字以内。那张蓝色照片先留着，等放到墙边再看。</p>
+                <p>闭馆后，和阿禾去河边的小店喝了壶乌龙。聊着聊着，话题又转到店里那套蓝边杯子。</p>
+              </div>
+              <a class="source-panel" href="#transcript-source"><span class="play-icon" aria-hidden="true">▶</span><div><strong>展签校对</strong><span>00:36 · 原声片段</span></div><span class="chevron" aria-hidden="true">›</span></a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="board booking-board" id="booking" aria-labelledby="booking-heading">
+      <header class="board-header">
+        <h1 id="booking-heading">同一个预约，两种视觉方向</h1>
+        <p>使用相同活动、余位和手机尺寸</p>
+      </header>
+      <div class="comparison">
+        <section aria-labelledby="editorial-label">
+          <h2 class="label" id="editorial-label">编辑推荐式</h2>
+          <div class="screen editorial">
+            <div class="status"><span>9:41</span><span class="connection" aria-hidden="true">▴ ◒ ▰</span></div>
+            <header class="book-header"><span>北街书店</span><span>活动</span></header>
+            <div class="book-content">
+              <img class="book-cover" src="bookshop-cover.jpg" alt="暖光下的书店桌面和一本打开的书">
+              <h3>夜读<br>《看不见的城市》</h3>
+              <p class="book-description">带一本正在读的书，一起聊聊那些只存在于想象里的城市。</p>
+              <div class="editorial-details"><div><strong>周六 19:30</strong><span>北街书店二楼 · 60 分钟</span></div><span class="seats" data-seats>余 3 席</span></div>
+              <button type="button" class="reserve" data-reserve>预约座位</button>
+            </div>
+          </div>
+        </section>
+        <section aria-labelledby="utility-label">
+          <h2 class="label" id="utility-label">活动详情式</h2>
+          <div class="screen utility">
+            <div class="status"><span>9:41</span><span class="connection" aria-hidden="true">▴ ◒ ▰</span></div>
+            <header class="app-header"><span class="back" aria-hidden="true">‹</span>活动详情<span></span></header>
+            <div class="utility-content">
+              <p class="meta">北街书店</p>
+              <h3>夜读《看不见的城市》</h3>
+              <div class="time-panel"><div><span>活动时间</span><strong>周六 19:30</strong></div><span class="seats" data-seats>余 3 席</span></div>
+              <div class="facts"><div><span>地点</span><strong>北街书店二楼</strong></div><div><span>时长</span><strong>60 分钟</strong></div></div>
+              <button type="button" class="reserve" data-reserve>预约座位</button>
+              <div class="about-event"><h4>活动介绍</h4><p class="book-description">带一本正在读的书，一起聊聊那些只存在于想象里的城市。</p><img src="bookshop-cover.jpg" alt="暖光下的书店桌面和一本打开的书"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <script>
+    const reservationButtons = document.querySelectorAll('[data-reserve]');
+    let booked = false;
+    for (const button of reservationButtons) {
+      button.addEventListener('click', () => {
+        booked = !booked;
+        for (const action of reservationButtons) {
+          action.textContent = booked ? '已预约 · 点击取消' : '预约座位';
+        }
+        for (const seat of document.querySelectorAll('[data-seats]')) {
+          seat.textContent = booked ? '余 2 席' : '余 3 席';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

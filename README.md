@@ -2,6 +2,29 @@
 
 `feature-design` 把产品需求、实际内容和参考资料变成设计稿。可以用它给已有产品加功能，也可以为新项目建立自己的视觉方向。
 
+## 设计稿示例
+
+两组界面由可编辑的 HTML/CSS 设计稿渲染。下载仓库或安装包后，打开 `examples/index.html` 可查看源稿、试点预约和跳转原文，再自行改版。 [设计稿源文件](examples/)
+
+### 沿用现有产品设计
+
+![录音详情和每日回顾共用字级、边距和原声组件的并排界面设计稿](feature-design/references/images/recording-recap.png)
+
+### 同一内容，两种视觉方向
+
+![同一场书店夜读活动的两套手机预约设计稿，左边以书店推荐为主，右边以时间和余位为主](feature-design/references/images/bookshop-reservation.png)
+
+<details>
+<summary>书店封面素材</summary>
+
+封面由内置 ImageGen 生成，用于两种风格的同一场活动。
+
+```text
+Generate a single landscape 3:2 editorial photograph for an original indie bookshop evening reading event UI. Early night, a small warmly lit reading table close-up, an open unprinted/illegible text book on tactile dark olive cloth, a closed dark indigo clothbound book next to it, translucent amber reading-lamp glow from left, soft tall-shape suggestions of a nocturnal city through the far background window, intimate and quietly cinematic. A few papers at edge, no faces and no people, no readable text, no logos or inscriptions, no watermarks, no collage, no device or UI. Art directed as a museum-quality warm editorial cover photo, high-level visible shapes, dark pine green / amber palette, real material grain and restrained composition. Image crop should still read in a horizontal 2:1 UI thumbnail; keep the book within the middle 60%.
+```
+
+</details>
+
 ## 1. 安装和调用
 
 从 [Releases](https://github.com/ZhaoLegs/feature-design-skill/releases/latest) 下载 `feature-design-kit.zip`，或克隆本仓库。将整个 `feature-design` 文件夹复制到下列任一目录，保留 `SKILL.md` 及其配套文件。
@@ -64,7 +87,7 @@ cp -R ./feature-design "$HOME/.agents/skills/"
 
 > 保留编辑推荐的书封和标题，把余位提前到时间旁边。用一个占两行的活动名再跑一次，确认首屏仍能看到预约按钮。
 
-已有产品的示例，以及同一需求的两种视觉方向，可看 [Skill 内的示例](feature-design/references/examples.md)。
+上方的两组设计稿有对应的选材说明和检查方法。 [Skill 内的设计示例](feature-design/references/examples.md)
 
 ## 5. 交付前看这三处
 
