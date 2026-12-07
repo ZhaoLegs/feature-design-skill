@@ -64,7 +64,7 @@ button { font: inherit; cursor: pointer; }
 .editorial .seats { color: #803b2a; font-size: 12px; }
 .reserve { width: 100%; display: block; padding: 11px 12px; min-height: 43px; border: 0; color: white; font-size: 14px; font-weight: 680; }
 .editorial .reserve { background: #803b2a; }
-.editorial .reserve:focus-visible, .tp7-paper .reserve:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
+.editorial .reserve:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
 
 .tp7-paper {
   --paper-ink: #191a18;
@@ -86,33 +86,33 @@ button { font: inherit; cursor: pointer; }
 .paper-metrics div { display: grid; gap: 4px; }
 .paper-metrics strong { font: 17px/1.25 ui-monospace, "PingFang SC", monospace; }
 .paper-metrics div > span { font-size: 13px; color: var(--paper-secondary); }
-.paper-seats { display: flex; align-items: center; gap: 6px; }
-.paper-dot {
-  width: 8px;
-  height: 8px;
-  border: 1px solid #ad54227c;
-  border-radius: 50%;
-  background: linear-gradient(#d55a1a, #ff9a45 65%, #ffe5b7);
-  box-shadow: inset 0 1px #ffffff84;
-}
 .paper-divider { height: 2px; margin-top: 17px; background: linear-gradient(to bottom, #00000027 50%, #ffffffde 50%); }
 .paper-story { margin: 26px 0 21px; }
 .paper-story h4 { margin-bottom: 12px; font-size: 20px; font-weight: 400; }
 .paper-story .book-description { font-size: 16px; line-height: 24px; }
 .paper-story img { display: block; width: 100%; height: 92px; object-fit: cover; border-radius: 5px; margin-top: 14px; }
-.tp7-paper .reserve {
-  min-height: 44px;
+.paper-reserve {
+  align-self: flex-end;
   margin-top: auto;
-  border: 1px solid #8f8f8a80;
-  border-radius: 24px;
-  color: var(--paper-ink);
-  font-size: 15px;
-  font-weight: 500;
-  background: radial-gradient(ellipse at center bottom, #ffffffa8, transparent 75%),
-    linear-gradient(#b0b0ae, #c6c6c5 32%, #ececea 68%, #fafafa);
-  box-shadow: inset 0 1px 1px #ffffffba, inset 0 -1px #ffffffdf, 0 1px 2px #00000029;
+  min-width: 82px;
+  min-height: 36px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 999px;
+  color: white;
+  font: 600 16px/1.25 system-ui, sans-serif;
+  background:
+    radial-gradient(ellipse 56% 58% at 50% 0, #ffffff8a, #ffffff29 65%, transparent 100%),
+    radial-gradient(ellipse 52% 48% at 50% 100%, #ffffffb8, #ffffff61 44%, transparent 100%),
+    linear-gradient(#1f3b8f, #29529e 32%, #759ec2 56%, #abc9d6 75%, #def0f0);
+  box-shadow: inset 0 1px #0a172b73, inset 0 -1px #ffffffb8, 0 2px 3px #00000029;
+  text-shadow: 0 1px 1px #0a172bcc;
 }
-.tp7-paper .reserve:active { transform: translateY(1px); }
+.paper-reserve:focus-visible { outline: 2px solid #1f3b8f; outline-offset: 3px; }
+.paper-reserve:active { box-shadow: inset 0 1px #0a172b73, inset 0 -1px #ffffffb8, 0 1px 2px #00000029; }
+@media (prefers-reduced-motion: no-preference) {
+  .paper-reserve:active { transform: scale(.91); }
+}
 
 [data-view]:not([data-view=""]) .contents { display: none; }
 [data-view="recap"] .booking-board, [data-view="booking"] .recap-board { display: none; }
